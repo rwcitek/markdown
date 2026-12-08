@@ -8,6 +8,14 @@ languages already existed.
 These ancestral and parallel formats were developed to solve specific problems: 
 documenting software, powering collaborative wikis, and standardizing multi-format technical publishing.
 
+> The history of digital document production goes even further back:
+> - ~1965 : RUNOFF
+> - ~1970 : roff
+> - ~1972 : nroff, troff
+> - ~1977 : TeX
+> - ~1984 : PostScript
+> - ~1985 : LaTeX
+
 ## 1986: GNU Texinfo
 
 ### The Purpose: Multi-Format Technical Documentation
