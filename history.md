@@ -153,6 +153,7 @@ Today, Markdown is the undisputed standard for:
 2.  Static site generators (Jekyll, Hugo, Astro)
 3.  Note-taking applications (Obsidian, Notion)
 4.  Technical blogging and communication
+5.  AI system prompts, agent skill files, and knowledge base instructions
 
 It remains one of the most widely adopted tools for digital writing due to its simplicity, speed, and platform-independence.
 
